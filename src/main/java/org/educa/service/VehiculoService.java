@@ -15,7 +15,7 @@ public class VehiculoService {
     VehiculoDAO vehiculoDAO = new VehiculoImplDAO();
 
     public List<VehiculoEntity> readFile(String fileXml) throws JAXBException {
-        //TODO: Implementar
+        List<VehiculoEntity> vehiculoEntityList = vehiculoDAO.readFile(fileXml);
 
         return null;
     }
